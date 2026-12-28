@@ -144,8 +144,6 @@ authentication; keep it on a trusted network or set `FLASK_HOST=127.0.0.1`.
 - Mapping is a simulation over a hard-coded world; no LiDAR/depth sensor input path exists in the maintained scripts.
 - No automated tests and no CI. Verification was manual on the course hardware.
 - The repo intentionally tracks the trained weights (`best.pt`, `yolov8n.pt`, `best_ncnn_model/`, ~30 MB of blobs) so inference works out of the box; the full training run outputs under `model/runs/` (plots + `last.pt`) are also committed. If you clone just to use the code, consider a shallow clone (`git clone --depth 1`).
-- `model/legacy_files/progress_report.pdf` is the university progress report and contains student IDs; remove it if that is undesirable for your context.
-- A Roboflow API key that was hard-coded in `model/legacy_files/download_data.py` in the git history has been replaced with an environment variable. The old key was public in history — it should be rotated/deleted in Roboflow.
 
 ## Future work (not done)
 
